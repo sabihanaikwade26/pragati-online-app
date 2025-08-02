@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pragati Books</string>
+<!--    <string name="facebook_app_id">493036882919629</string>-->
+<!--    <string name="fb_login_protocol_scheme">fb493036882919629</string>-->
+<!--    <string name="facebook_client_token">2a6941db4d47499fcc33d02d771771cf</string>-->
+ <!--   <string name="facebook_app_id">1039213150295886</string>
+    <string name="fb_login_protocol_scheme">fb1039213150295886</string>
+    <string name="facebook_client_token">78e388e00e04277f9256de2b15cbb527</string>-->
+    <string name="facebook_app_id">1029322381750533</string>
+    <string name="facebook_client_token">9d50c217ed506ded61fa87b35da9142d</string>
+    <string name="fb_login_protocol_scheme">fb1029322381750533</string>
+</resources>

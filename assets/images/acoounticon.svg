@@ -1,0 +1,7 @@
+<svg id="User" xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28">
+  <g id="Group_70" data-name="Group 70">
+    <path id="Vector" d="M5.833,11.667a5.833,5.833,0,1,1,5.833-5.833A5.833,5.833,0,0,1,5.833,11.667Z" transform="translate(8.167 2.333)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" stroke-dasharray="0 0"/>
+    <path id="Vector-2" data-name="Vector" d="M20.043,8.167C20.043,3.652,15.552,0,10.022,0S0,3.652,0,8.167" transform="translate(3.979 17.5)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" stroke-dasharray="0 0"/>
+  </g>
+  <path id="Vector-3" data-name="Vector" d="M28,0V28H0V0Z" fill="none" opacity="0"/>
+</svg>

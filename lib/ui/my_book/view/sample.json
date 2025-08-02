@@ -1,0 +1,3832 @@
+{
+  "output": {
+    "Personal": {
+      "BookInfo": [
+        {
+          "id": "1",
+          "name": "Mathematics-I",
+          "content_code": "MA6151",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/1/OnoS9b.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "6833",
+              "content_id": "1",
+              "name": "Unit I - MA6151 MATHEMATICS-I",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/1/encrypt_files/pYbWMc.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "6834",
+              "content_id": "1",
+              "name": "Unit II - MA6151 MATHEMATICS-I",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/1/encrypt_files/KMIfBn.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "6835",
+              "content_id": "1",
+              "name": "Unit III - MA6151 MATHEMATICS-I",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/1/encrypt_files/LXU1nR.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "6836",
+              "content_id": "1",
+              "name": "Unit IV - MA6151 MATHEMATICS-I",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/1/encrypt_files/mokHF6.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "6837",
+              "content_id": "1",
+              "name": "Unit V - MA6151 MATHEMATICS-I",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/1/encrypt_files/DMoqZ7.epub",
+              "file_type": "ePUB"
+            }
+          ]
+        },
+        {
+          "id": "2",
+          "name": "Mathematics - II",
+          "content_code": "MA6251",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/2/wRWVXK.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "7778",
+              "content_id": "2",
+              "name": "Unit 1 - MA6251 MATHEMATICS-II",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/2/encrypt_files/milAiJ.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "7779",
+              "content_id": "2",
+              "name": "Unit II - MA6251 MATHEMATICS-II",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/2/encrypt_files/RJrGgp.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "7780",
+              "content_id": "2",
+              "name": "Unit III - MA6251 MATHEMATICS-II",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/2/encrypt_files/NHtn3P.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "7781",
+              "content_id": "2",
+              "name": "Unit IV - MA6251 MATHEMATICS-II",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/2/encrypt_files/BBHR1c.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "7782",
+              "content_id": "2",
+              "name": "Unit V - MA6251 MATHEMATICS-II",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/2/encrypt_files/AVhWC6.epub",
+              "file_type": "ePUB"
+            }
+          ]
+        },
+        {
+          "id": "3",
+          "name": "Transforms and Partial Differential Equations",
+          "content_code": "MA6351",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/3/dwGtIM.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "7108",
+              "content_id": "3",
+              "name": "Unit I - MA6351 TRANSFORMS AND PARTIAL DIFFERENTIAL EQUATIONS",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/3/encrypt_files/SKoov5.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "7109",
+              "content_id": "3",
+              "name": "Unit II - MA6351 TRANSFORMS AND PARTIAL DIFFERENTIAL EQUATIONS",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/3/encrypt_files/s62Mmt.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "7110",
+              "content_id": "3",
+              "name": "Unit III - MA6351 TRANSFORMS AND PARTIAL DIFFERENTIAL EQUATIONS",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/3/encrypt_files/T2Mtyl.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "7111",
+              "content_id": "3",
+              "name": "Unit IV - MA6351 TRANSFORMS AND PARTIAL DIFFERENTIAL EQUATIONS",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/3/encrypt_files/GGp2Tl.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "7112",
+              "content_id": "3",
+              "name": "Unit V - MA6351 TRANSFORMS AND PARTIAL DIFFERENTIAL EQUATIONS",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/3/encrypt_files/ZTMHxT.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "9350",
+              "content_id": "3",
+              "name": "MA6351 TRANSFORMS AND PARTIAL DIFFERENTIAL EQUATIONS  UNIT - I , II & III",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/3/encrypt_files/pass_9350.epub",
+              "file_type": "PDF"
+            }
+          ]
+        },
+        {
+          "id": "4",
+          "name": "Discrete Mathematics",
+          "content_code": "MA6566",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/4/qD418h.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "7114",
+              "content_id": "4",
+              "name": "Unit I - MA6566 DISCRETE MATHEMATICS",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/4/encrypt_files/P1Pntv.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "7115",
+              "content_id": "4",
+              "name": "Unit II - MA6566 DISCRETE MATHEMATICS",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/4/encrypt_files/64J0wm.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "7116",
+              "content_id": "4",
+              "name": "Unit III - MA6566 DISCRETE MATHEMATICS",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/4/encrypt_files/hJggg9.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "7117",
+              "content_id": "4",
+              "name": "Unit IV - MA6566 DISCRETE MATHEMATICS",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/4/encrypt_files/FSDlZW.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "7118",
+              "content_id": "4",
+              "name": "Unit V - MA6566 DISCRETE MATHEMATICS",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/4/encrypt_files/Cu8xlp.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "9347",
+              "content_id": "4",
+              "name": "MA6566 DISCRETE MATHEMATICS UNIT - I",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/4/encrypt_files/pass_9347.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "9348",
+              "content_id": "4",
+              "name": "MA6566 DISCRETE MATHEMATICS UNIT - II",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/4/encrypt_files/pass_9348.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "9349",
+              "content_id": "4",
+              "name": "MA6566 DISCRETE MATHEMATICS UNIT - III",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/4/encrypt_files/pass_9349.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "11141",
+              "content_id": "4",
+              "name": "UNIT 3 & 5",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/4/encrypt_files/pass_11141.epub",
+              "file_type": "PDF"
+            }
+          ]
+        },
+        {
+          "id": "5",
+          "name": "Engineering Chemistry- I ",
+          "content_code": "CY6151",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/5/u1akp2.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "7772",
+              "content_id": "5",
+              "name": "Unit I - CY6151 ENGINEERING CHEMISTRY-I",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/5/encrypt_files/2lt68Q.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "7773",
+              "content_id": "5",
+              "name": "Unit II - CY6151 ENGINEERING CHEMISTRY-I",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/5/encrypt_files/cQbZjN.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "7774",
+              "content_id": "5",
+              "name": "Unit III - CY6151 ENGINEERING CHEMISTRY-I",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/5/encrypt_files/lGMyDE.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "7775",
+              "content_id": "5",
+              "name": "Unit IV - CY6151 ENGINEERING CHEMISTRY-I",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/5/encrypt_files/zV1Jbx.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "7776",
+              "content_id": "5",
+              "name": "Unit V - CY6151 ENGINEERING CHEMISTRY-I",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/5/encrypt_files/goKGWl.epub",
+              "file_type": "ePUB"
+            }
+          ]
+        },
+        {
+          "id": "6",
+          "name": "Engineering Physics- I",
+          "content_code": "PH6151",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6/VgiRQM.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "6814",
+              "content_id": "6",
+              "name": "Unit I - PH6151 ENGINEERING PHYSICS-I",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6/encrypt_files/QzDKcf.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "6815",
+              "content_id": "6",
+              "name": "Unit II - PH6151 ENGINEERING PHYSICS-I",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6/encrypt_files/UEKcx8.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "6816",
+              "content_id": "6",
+              "name": "Unit III - PH6151 ENGINEERING PHYSICS-I",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6/encrypt_files/hbsH6R.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "6817",
+              "content_id": "6",
+              "name": "Unit IV - PH6151 ENGINEERING PHYSICS-I",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6/encrypt_files/w3v1w6.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "6818",
+              "content_id": "6",
+              "name": "Unit V - PH6151 ENGINEERING PHYSICS-I",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6/encrypt_files/WpbCXD.epub",
+              "file_type": "ePUB"
+            }
+          ]
+        },
+        {
+          "id": "7",
+          "name": "Computer Programming",
+          "content_code": "GE6151",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/7/fFUxP5.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "7035",
+              "content_id": "7",
+              "name": "Unit I - GE6151 COMPUTER PROGRAMMING",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/7/encrypt_files/W1E9Sk.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "7036",
+              "content_id": "7",
+              "name": "Unit II - GE6151 COMPUTER PROGRAMMING",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/7/encrypt_files/yHqCT6.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "7037",
+              "content_id": "7",
+              "name": "Unit III - GE6151 COMPUTER PROGRAMMING",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/7/encrypt_files/8AJ8Ue.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "7038",
+              "content_id": "7",
+              "name": "Unit IV - GE6151 COMPUTER PROGRAMMING",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/7/encrypt_files/ATVOZF.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "7039",
+              "content_id": "7",
+              "name": "Unit V - GE6151 COMPUTER PROGRAMMING",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/7/encrypt_files/YbR4LH.epub",
+              "file_type": "ePUB"
+            }
+          ]
+        },
+        {
+          "id": "8",
+          "name": "Engineering Graphics",
+          "content_code": "GE6152",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/8/9Zst5P.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "7138",
+              "content_id": "8",
+              "name": "Unit I - GE6152 ENGINEERING GRAPHICS",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/8/encrypt_files/anH1Ip.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "7139",
+              "content_id": "8",
+              "name": "Unit II - GE6152 ENGINEERING GRAPHICS",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/8/encrypt_files/w0vijx.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "7140",
+              "content_id": "8",
+              "name": "Unit III - GE6152 ENGINEERING GRAPHICS",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/8/encrypt_files/oR0LF5.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "7141",
+              "content_id": "8",
+              "name": "Unit IV - GE6152 ENGINEERING GRAPHICS",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/8/encrypt_files/rDdaUJ.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "7142",
+              "content_id": "8",
+              "name": "Unit V - GE6152 ENGINEERING GRAPHICS",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/8/encrypt_files/wuXil4.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "11087",
+              "content_id": "8",
+              "name": "",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/8/encrypt_files/pass_11087.epub",
+              "file_type": "PDF"
+            }
+          ]
+        },
+        {
+          "id": "9",
+          "name": "Professional Ethics in Engineering",
+          "content_code": "GE6075",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/9/q7QCVK.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "7144",
+              "content_id": "9",
+              "name": "Unit I - GE6075 PROFESSIONAL ETHICS IN ENGINEERING",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/9/encrypt_files/wtR9bm.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "7145",
+              "content_id": "9",
+              "name": "Unit II - GE6075 PROFESSIONAL ETHICS IN ENGINEERING",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/9/encrypt_files/KO6OOF.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "7146",
+              "content_id": "9",
+              "name": "Unit III - GE6075 PROFESSIONAL ETHICS IN ENGINEERING",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/9/encrypt_files/abH2k2.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "7147",
+              "content_id": "9",
+              "name": "Unit IV - GE6075 PROFESSIONAL ETHICS IN ENGINEERING",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/9/encrypt_files/wIcydC.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "7148",
+              "content_id": "9",
+              "name": "Unit V - GE6075 PROFESSIONAL ETHICS IN ENGINEERING",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/9/encrypt_files/vggHch.epub",
+              "file_type": "ePUB"
+            }
+          ]
+        },
+        {
+          "id": "10",
+          "name": "Environmental Science and Engineering",
+          "content_code": "GE6351",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/10/LvrVh1.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "7132",
+              "content_id": "10",
+              "name": "Unit I - GE6351 ENVIRONMENTAL SCIENCE AND ENGINEERING",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/10/encrypt_files/WjWdy8.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "7133",
+              "content_id": "10",
+              "name": "Unit II - GE6351 ENVIRONMENTAL SCIENCE AND ENGINEERING",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/10/encrypt_files/F3qDR2.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "7134",
+              "content_id": "10",
+              "name": "Unit III - GE6351 ENVIRONMENTAL SCIENCE AND ENGINEERING",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/10/encrypt_files/Uimw80.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "7135",
+              "content_id": "10",
+              "name": "Unit IV - GE6351 ENVIRONMENTAL SCIENCE AND ENGINEERING",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/10/encrypt_files/7aSvVc.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "7136",
+              "content_id": "10",
+              "name": "Unit V - GE6351 ENVIRONMENTAL SCIENCE AND ENGINEERING",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/10/encrypt_files/pK8Qcn.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "9352",
+              "content_id": "10",
+              "name": "GE6351 ENVIRONMENTAL SCIENCE AND ENGINEERING  UNIT - I, II & III ( 2 MARK QUESTIONS)",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/10/encrypt_files/pass_9352.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "9353",
+              "content_id": "10",
+              "name": "GE6351 ENVIRONMENTAL SCIENCE AND ENGINEERING  UNIT - I, II & III ( 16 MARK QUESTIONS )",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/10/encrypt_files/pass_9353.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "16178",
+              "content_id": "10",
+              "name": "PART A[UNITS1,2,3]",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/10/encrypt_files/pass_16178.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "16180",
+              "content_id": "10",
+              "name": "PART B[UNITS[1,2,3]",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/10/encrypt_files/pass_16180.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "18076",
+              "content_id": "10",
+              "name": "UNIT4",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/10/encrypt_files/pass_3036.pdf",
+              "file_type": "PDF"
+            },
+            {
+              "id": "18079",
+              "content_id": "10",
+              "name": "UNIT5",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/10/encrypt_files/pass_3974.pdf",
+              "file_type": "PDF"
+            }
+          ]
+        },
+        {
+          "id": "11",
+          "name": "Total Quality Management ",
+          "content_code": "GE6757",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/11/RpKnZi.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "6826",
+              "content_id": "11",
+              "name": "Unit I - GE6757 TOTAL QUALITY MANAGEMENT",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/11/encrypt_files/hQtp63.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "6827",
+              "content_id": "11",
+              "name": "Unit II - GE6757 TOTAL QUALITY MANAGEMENT",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/11/encrypt_files/ZD2Ne8.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "6828",
+              "content_id": "11",
+              "name": "Unit III - GE6757 TOTAL QUALITY MANAGEMENT",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/11/encrypt_files/9DZrDU.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "6829",
+              "content_id": "11",
+              "name": "Unit IV - GE6757 TOTAL QUALITY MANAGEMENT",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/11/encrypt_files/0bUBCA.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "6830",
+              "content_id": "11",
+              "name": "Unit V - GE6757 TOTAL QUALITY MANAGEMENT",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/11/encrypt_files/VMfPqZ.epub",
+              "file_type": "ePUB"
+            }
+          ]
+        },
+        {
+          "id": "12",
+          "name": "Principles of Management",
+          "content_code": "MG6851",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/12/q437mL.JPG",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "6809",
+              "content_id": "12",
+              "name": "Unit I - MG6851 PRINCIPLES OF MANAGEMENT",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/12/encrypt_files/TyEbes.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "6810",
+              "content_id": "12",
+              "name": "Unit II - MG6851 PRINCIPLES OF MANAGEMENT",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/12/encrypt_files/WuCoMN.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "6811",
+              "content_id": "12",
+              "name": "Unit III - MG6851 PRINCIPLES OF MANAGEMENT",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/12/encrypt_files/vEvDEU.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "6812",
+              "content_id": "12",
+              "name": "Unit IV - MG6851 PRINCIPLES OF MANAGEMENT",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/12/encrypt_files/Qj3tRH.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "6813",
+              "content_id": "12",
+              "name": "Unit V - MG6851 PRINCIPLES OF MANAGEMENT",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/12/encrypt_files/K0aH8v.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "11053",
+              "content_id": "12",
+              "name": "Unit 1 to 5 Notes",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/12/encrypt_files/pass_11053.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "11054",
+              "content_id": "12",
+              "name": "Question Bank",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/12/encrypt_files/pass_11054.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "11055",
+              "content_id": "12",
+              "name": "UNIT 4 Question and Answer",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/12/encrypt_files/pass_11055.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "11056",
+              "content_id": "12",
+              "name": "Unit 5 Question and Answer",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/12/encrypt_files/pass_11056.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "12295",
+              "content_id": "12",
+              "name": "MG 6851 PRINCIPLES OF MANAGEMENT UNIT 1 TO 5 Q&A",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/12/encrypt_files/pass_12295.epub",
+              "file_type": "PDF"
+            }
+          ]
+        },
+        {
+          "id": "26",
+          "name": "Manufacturing Technology - I",
+          "content_code": "ME6302",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/26/hCRCsb.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "6768",
+              "content_id": "26",
+              "name": "Unit I - ME6302 MANUFACTURING TECHNOLOGY-I",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/26/encrypt_files/kHYEZj.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "6769",
+              "content_id": "26",
+              "name": "Unit II - ME6302 MANUFACTURING TECHNOLOGY-I",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/26/encrypt_files/hMNFL1.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "6770",
+              "content_id": "26",
+              "name": "Unit III - ME6302 MANUFACTURING TECHNOLOGY-I",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/26/encrypt_files/qRpgxA.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "6771",
+              "content_id": "26",
+              "name": "Unit IV - ME6302 MANUFACTURING TECHNOLOGY-I",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/26/encrypt_files/k3vKhS.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "6772",
+              "content_id": "26",
+              "name": "Unit V - ME6302 MANUFACTURING TECHNOLOGY-I",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/26/encrypt_files/R9EBIM.epub",
+              "file_type": "ePUB"
+            }
+          ]
+        },
+        {
+          "id": "49",
+          "name": "Housing Planning and  Management ",
+          "content_code": "CE6007",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/49/tphS1q.jpg",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "6561",
+              "content_id": "49",
+              "name": "Unit I - CE6007 HOUSING PLANNING AND MANAGEMENT",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/49/encrypt_files/ExlYbo.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "6562",
+              "content_id": "49",
+              "name": "Unit II - CE6007 HOUSING PLANNING AND MANAGEMENT",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/49/encrypt_files/HYnNj4.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "6563",
+              "content_id": "49",
+              "name": "Unit III - CE6007 HOUSING PLANNING AND MANAGEMENT",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/49/encrypt_files/xI7ydS.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "6564",
+              "content_id": "49",
+              "name": "Unit IV - CE6007 HOUSING PLANNING AND MANAGEMENT",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/49/encrypt_files/SSA3y8.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "6565",
+              "content_id": "49",
+              "name": "Unit V - CE6007 HOUSING PLANNING AND MANAGEMENT",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/49/encrypt_files/NqaDVk.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "9319",
+              "content_id": "49",
+              "name": "CE6007-unit-1-HPM",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/49/encrypt_files/pass_9319.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "9337",
+              "content_id": "49",
+              "name": "CE6007-HPM-Unit-2-",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/49/encrypt_files/pass_9337.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "9338",
+              "content_id": "49",
+              "name": "CE6007-HPM-Unit-3",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/49/encrypt_files/pass_9338.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "10984",
+              "content_id": "49",
+              "name": "CE6007-HPM-Unit-IV",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/49/encrypt_files/pass_10984.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "10987",
+              "content_id": "49",
+              "name": "CE6007-Unit-5-HPM",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/49/encrypt_files/pass_10987.epub",
+              "file_type": "PDF"
+            }
+          ]
+        },
+        {
+          "id": "63",
+          "name": "Digital Electronics ",
+          "content_code": "EC6302",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/63/vyupQB.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "6684",
+              "content_id": "63",
+              "name": "Unit I - EC6302 DIGITAL ELECTRONICS",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/63/encrypt_files/MaI1yp.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "6685",
+              "content_id": "63",
+              "name": "Unit II - EC6302 DIGITAL ELECTRONICS",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/63/encrypt_files/MbtTmx.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "6686",
+              "content_id": "63",
+              "name": "Unit III - EC6302 DIGITAL ELECTRONICS",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/63/encrypt_files/6NV0o5.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "6687",
+              "content_id": "63",
+              "name": "Unit IV - EC6302 DIGITAL ELECTRONICS",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/63/encrypt_files/CRk6iP.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "6688",
+              "content_id": "63",
+              "name": "Unit V - EC6302 DIGITAL ELECTRONICS",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/63/encrypt_files/1ysJfk.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "10910",
+              "content_id": "63",
+              "name": "EC 6302 - DiGITAL ELECTRONICS (UNIT IV & V)",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/63/encrypt_files/pass_10910.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "10911",
+              "content_id": "63",
+              "name": "EC 6302 DIGITAL ELEC (UNI I,II & III)",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/63/encrypt_files/pass_10911.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "10912",
+              "content_id": "63",
+              "name": "EC 6302 DIGITAL ELEC QB",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/63/encrypt_files/pass_10912.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "10914",
+              "content_id": "63",
+              "name": "EC 6013 AMP & MC",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/63/encrypt_files/pass_10914.epub",
+              "file_type": "PDF"
+            }
+          ]
+        },
+        {
+          "id": "207",
+          "name": "Design And Drawing of Steel Structures",
+          "content_code": "RT32011",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/207/MiFhS6.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "5805",
+              "content_id": "207",
+              "name": "Unit 1 - RT32011 Design and drawing of steel structures",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/207/encrypt_files/alDBBB.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "5806",
+              "content_id": "207",
+              "name": "Unit 2 - RT32011 Design and drawing of steel structures",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/207/encrypt_files/uT6CTx.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "5807",
+              "content_id": "207",
+              "name": "Unit 3 - RT32011 Design and drawing of steel structures",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/207/encrypt_files/ipCosG.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "5808",
+              "content_id": "207",
+              "name": "Unit 4 - RT32011 Design and drawing of steel structures",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/207/encrypt_files/2cmaEQ.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "5809",
+              "content_id": "207",
+              "name": "Unit 5 - RT32011 Design and drawing of steel structures",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/207/encrypt_files/Vs73Gw.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "5810",
+              "content_id": "207",
+              "name": "Unit 6 - RT32011 Design and drawing of steel structures",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/207/encrypt_files/iwj38L.epub",
+              "file_type": "ePUB"
+            }
+          ]
+        },
+        {
+          "id": "268",
+          "name": " Grid and Cloud Computing",
+          "content_code": "CS6703",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/268/BLT3Zx.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "6660",
+              "content_id": "268",
+              "name": "Unit I - CS6703 GRID AND CLOUD COMPUTING",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/268/encrypt_files/saByXu.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "6661",
+              "content_id": "268",
+              "name": "Unit II - CS6703 GRID AND CLOUD COMPUTING",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/268/encrypt_files/yReMxP.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "6662",
+              "content_id": "268",
+              "name": "Unit III - CS6703 GRID AND CLOUD COMPUTING",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/268/encrypt_files/3ZEsk3.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "6663",
+              "content_id": "268",
+              "name": "Unit IV - CS6703 GRID AND CLOUD COMPUTING",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/268/encrypt_files/VMpZlu.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "6664",
+              "content_id": "268",
+              "name": "Unit V - CS6703 GRID AND CLOUD COMPUTING",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/268/encrypt_files/YUFqUf.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "9293",
+              "content_id": "268",
+              "name": "CS6703-GCC-UNITI",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/268/encrypt_files/pass_9293.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "9294",
+              "content_id": "268",
+              "name": "CS6703-GCC-UNIT2",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/268/encrypt_files/pass_9294.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "9295",
+              "content_id": "268",
+              "name": "CS6703-GCC-UNIT3",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/268/encrypt_files/pass_9295.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "10952",
+              "content_id": "268",
+              "name": "CS6703-GCC-UNIT4",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/268/encrypt_files/pass_10952.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "10953",
+              "content_id": "268",
+              "name": "CS6703-GCC-UNIT5",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/268/encrypt_files/pass_10953.epub",
+              "file_type": "PDF"
+            }
+          ]
+        },
+        {
+          "id": "271",
+          "name": "Cryptography and Network Security",
+          "content_code": "CS6701",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/271/bWpNhv.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "6648",
+              "content_id": "271",
+              "name": "Unit I - CS6701 CRYPTOGRAPHY AND NETWORK SECURITY",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/271/encrypt_files/CvKoMQ.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "6649",
+              "content_id": "271",
+              "name": "Unit II - CS6701 CRYPTOGRAPHY AND NETWORK SECURITY",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/271/encrypt_files/rBCfFv.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "6650",
+              "content_id": "271",
+              "name": "Unit III - CS6701 CRYPTOGRAPHY AND NETWORK SECURITY",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/271/encrypt_files/8nefNq.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "6651",
+              "content_id": "271",
+              "name": "Unit IV - CS6701 CRYPTOGRAPHY AND NETWORK SECURITY",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/271/encrypt_files/G1LdXN.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "6652",
+              "content_id": "271",
+              "name": "Unit V - CS6701 CRYPTOGRAPHY AND NETWORK SECURITY",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/271/encrypt_files/3ey52J.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "9650",
+              "content_id": "271",
+              "name": "UNIT-1 CS6701 CNS HANDWRITTEN NOTES",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/271/encrypt_files/pass_9650.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "9651",
+              "content_id": "271",
+              "name": "UNIT 2 CS6701 CNS HANDWRITTEN NOTES",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/271/encrypt_files/pass_9651.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "9652",
+              "content_id": "271",
+              "name": "UNIT 2-3 CS6701 CNS HANDWRITTEN NOTES",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/271/encrypt_files/pass_9652.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "9653",
+              "content_id": "271",
+              "name": "UNIT 3 CS6701 CNS HANDWRITTEN NOTES",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/271/encrypt_files/pass_9653.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "11110",
+              "content_id": "271",
+              "name": "UNIT IV - CS6701 (HAND WRITTEN NOTES)",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/271/encrypt_files/pass_11110.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "11137",
+              "content_id": "271",
+              "name": "CNS-CS6701-UNIT5(HAND WRITTEN NOTES)",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/271/encrypt_files/pass_11137.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "15808",
+              "content_id": "271",
+              "name": "Cryptography and Network Security",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/271/encrypt_files/pass_15808.epub",
+              "file_type": "PDF"
+            }
+          ]
+        },
+        {
+          "id": "757",
+          "name": "Signals and Systems",
+          "content_code": "ULZN0001",
+          "author_name": "Prof. S. Ilaiyaraja, B.E., M.E., (Ph.D),LIETE, LISTE",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/757/SUaY4B.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "7749",
+              "content_id": "757",
+              "name": "ULZN0001 Signals and Systems",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/757/encrypt_files/pass_7749.epub",
+              "file_type": "PDF"
+            }
+          ]
+        },
+        {
+          "id": "1179",
+          "name": "Digital Signal Processing",
+          "content_code": "IT6502",
+          "author_name": "Prof. S. Ilaiyaraja, B.E., M.E., (Ph.D),LIETE, LISTE",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/1179/LA0NVR.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "8968",
+              "content_id": "1179",
+              "name": "IT6502 Digital Signal Processing",
+              "file_desc": "IT6502 Digital Signal Processing",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/1179/encrypt_files/pass_8968.epub",
+              "file_type": "PDF"
+            }
+          ]
+        },
+        {
+          "id": "1180",
+          "name": "Digital Signal Processing Question Bank",
+          "content_code": "IT6502",
+          "author_name": "Prof. S. Ilaiyaraja, B.E., M.E., (Ph.D),LIETE, LISTE",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/1180/QyikHv.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "8969",
+              "content_id": "1180",
+              "name": " Digital Signal Processing Exhaustive Question Bank",
+              "file_desc": "IT6502 Digital Signal Processing Exhaustive Question Bank.",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/1180/encrypt_files/pass_8969.epub",
+              "file_type": "PDF"
+            }
+          ]
+        },
+        {
+          "id": "1526",
+          "name": "Problem Solving And Python Programming - Syllabus",
+          "content_code": "GE8151",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/1526/W8znyz.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "10921",
+              "content_id": "1526",
+              "name": "GE8151 Problem Solving And Python Programming",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/1526/encrypt_files/pass_10921.epub",
+              "file_type": "PDF"
+            }
+          ]
+        },
+        {
+          "id": "2641",
+          "name": "COMPOSITE MATERIALS AND MECHANICS",
+          "content_code": "ME6007",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/2641/5Woiy4.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "13290",
+              "content_id": "2641",
+              "name": "Unit I - ME6007\tCOMPOSITE MATERIALS AND MECHANICS",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/2641/encrypt_files/CPk9UO.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "13291",
+              "content_id": "2641",
+              "name": "Unit II - ME6007\tCOMPOSITE MATERIALS AND MECHANICS",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/2641/encrypt_files/AwQdfw.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "13292",
+              "content_id": "2641",
+              "name": "Unit III - ME6007\tCOMPOSITE MATERIALS AND MECHANICS",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/2641/encrypt_files/2K1k1Q.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "13293",
+              "content_id": "2641",
+              "name": "Unit IV - ME6007\tCOMPOSITE MATERIALS AND MECHANICS",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/2641/encrypt_files/XQ8fRv.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "13294",
+              "content_id": "2641",
+              "name": "Unit V - ME6007\tCOMPOSITE MATERIALS AND MECHANICS",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/2641/encrypt_files/dKdSY2.epub",
+              "file_type": "ePUB"
+            }
+          ]
+        },
+        {
+          "id": "3663",
+          "name": "Important Question for Linear & Digital IC Applications",
+          "content_code": "13A04508",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/3663/Pi5k1p.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "14431",
+              "content_id": "3663",
+              "name": "13A04508 Linear & Digital IC Applications",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/3663/encrypt_files/pass_14431.epub",
+              "file_type": "PDF"
+            }
+          ]
+        },
+        {
+          "id": "3664",
+          "name": "Important Question for Microprocessors & Microcontrollers",
+          "content_code": "13A04601",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/3664/M7ZWEL.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "14432",
+              "content_id": "3664",
+              "name": "13A04601 Microprocessors & Microcontrollers",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/3664/encrypt_files/pass_14432.epub",
+              "file_type": "PDF"
+            }
+          ]
+        },
+        {
+          "id": "5303",
+          "name": "Software Engineering",
+          "content_code": "ULZHS0083",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/5303/K3izTk.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "18512",
+              "content_id": "5303",
+              "name": "Unit I - ULZHS0083 Software Engineering",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/5303/encrypt_files/5u3Qvs.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "18513",
+              "content_id": "5303",
+              "name": "Unit II - ULZHS0083 Software Engineering",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/5303/encrypt_files/2zgBVM.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "18514",
+              "content_id": "5303",
+              "name": "Unit III - ULZHS0083 Software Engineering",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/5303/encrypt_files/u4hPl2.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "18515",
+              "content_id": "5303",
+              "name": "Unit IV - ULZHS0083 Software Engineering",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/5303/encrypt_files/byXBfa.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "18516",
+              "content_id": "5303",
+              "name": "Unit V - ULZHS0083 Software Engineering",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/5303/encrypt_files/1C1GeS.epub",
+              "file_type": "ePUB"
+            }
+          ]
+        },
+        {
+          "id": "5969",
+          "name": "Industrial Power Electronics_Syllabus",
+          "content_code": "30067",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/5969/FSoTaX.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "20861",
+              "content_id": "5969",
+              "name": "30067 Industrial Power Electronics_Syllabus",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/5969/encrypt_files/pass_20861.epub",
+              "file_type": "PDF"
+            }
+          ]
+        },
+        {
+          "id": "6084",
+          "name": "Important Question for Material Science and Metallurgy",
+          "content_code": "ME402",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6084/C00tjC.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "20979",
+              "content_id": "6084",
+              "name": "ME402 Material Science and Metallurgy",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6084/encrypt_files/pass_20979.epub",
+              "file_type": "PDF"
+            }
+          ]
+        },
+        {
+          "id": "6126",
+          "name": "Important Question for Cyber Security",
+          "content_code": "AUC002",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6126/h6LQsR.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "21057",
+              "content_id": "6126",
+              "name": "AUC002 Cyber Security",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6126/encrypt_files/pass_21057.epub",
+              "file_type": "PDF"
+            }
+          ]
+        },
+        {
+          "id": "6132",
+          "name": "Important Question for Machine Design-II",
+          "content_code": "EME602",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6132/ug86T5.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "21063",
+              "content_id": "6132",
+              "name": "EME602 Machine Design-II",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6132/encrypt_files/pass_21063.epub",
+              "file_type": "PDF"
+            }
+          ]
+        },
+        {
+          "id": "6134",
+          "name": "Important Question for Automotive Chassis & Suspension",
+          "content_code": "NAU601",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6134/zbm7FH.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "21065",
+              "content_id": "6134",
+              "name": "NAU601 Automotive Chassis & Suspension",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6134/encrypt_files/pass_21065.epub",
+              "file_type": "PDF"
+            }
+          ]
+        },
+        {
+          "id": "6136",
+          "name": "Important Question for Power System Analysis",
+          "content_code": "NEE601",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6136/SS8Wek.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "21067",
+              "content_id": "6136",
+              "name": "NEE601 Power System Analysis",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6136/encrypt_files/pass_21067.epub",
+              "file_type": "PDF"
+            }
+          ]
+        },
+        {
+          "id": "6137",
+          "name": "Important Question for Machine Design-II",
+          "content_code": "NME602",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6137/WcBXrn.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "21068",
+              "content_id": "6137",
+              "name": "NME602 Machine Design-II",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6137/encrypt_files/pass_21068.epub",
+              "file_type": "PDF"
+            }
+          ]
+        },
+        {
+          "id": "6138",
+          "name": "Important Question for Microcontroller for Embedded Systems",
+          "content_code": "NEC022R",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6138/ZvhLv6.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "21069",
+              "content_id": "6138",
+              "name": "NEC022R Microcontroller for Embedded Systems",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6138/encrypt_files/pass_21069.epub",
+              "file_type": "PDF"
+            }
+          ]
+        },
+        {
+          "id": "6148",
+          "name": "Engineering Mathematics-II",
+          "content_code": "30022",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6148/aARmS8.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "21133",
+              "content_id": "6148",
+              "name": "Unit I - 30022 Engineering Mathematics-II",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6148/encrypt_files/yu81ox.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "21134",
+              "content_id": "6148",
+              "name": "Unit II - 30022 Engineering Mathematics-II",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6148/encrypt_files/Mkmi44.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "21135",
+              "content_id": "6148",
+              "name": "Unit III - 30022 Engineering Mathematics-II",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6148/encrypt_files/XWgz65.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "21136",
+              "content_id": "6148",
+              "name": "Unit IV - 30022 Engineering Mathematics-II",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6148/encrypt_files/LnZYaU.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "21137",
+              "content_id": "6148",
+              "name": "Unit V - 30022 Engineering Mathematics-II",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6148/encrypt_files/31RpOd.epub",
+              "file_type": "ePUB"
+            }
+          ]
+        },
+        {
+          "id": "6207",
+          "name": "Computerised  Accounting (O.U)",
+          "content_code": "B.Com III-V (O.U)",
+          "author_name": "SIA PUBLISHERS",
+          "price": "140",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/6207/Gj6nJo.jpg",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "21823",
+              "content_id": "6207",
+              "name": "Content",
+              "file_desc": "Computerised  Accounting, B.Com III-V (O.U) ",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/6207/encrypt_files/pass_21823.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "21824",
+              "content_id": "6207",
+              "name": "Syllabus",
+              "file_desc": "Computerised  Accounting, B.Com III-V (O.U) ",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/6207/encrypt_files/pass_21824.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "21825",
+              "content_id": "6207",
+              "name": "Preface",
+              "file_desc": "Computerised  Accounting, B.Com III-V (O.U) ",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/6207/encrypt_files/pass_21825.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "21826",
+              "content_id": "6207",
+              "name": "Model Papers",
+              "file_desc": "Computerised  Accounting, B.Com III-V (O.U) ",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/6207/encrypt_files/pass_21826.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "21827",
+              "content_id": "6207",
+              "name": "IQs",
+              "file_desc": "Computerised  Accounting, B.Com III-V (O.U) ",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/6207/encrypt_files/pass_21827.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "21828",
+              "content_id": "6207",
+              "name": "Definitions",
+              "file_desc": "Computerised  Accounting, B.Com III-V (O.U) ",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/6207/encrypt_files/pass_21828.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "21829",
+              "content_id": "6207",
+              "name": "Unit-1",
+              "file_desc": "Computerised  Accounting, B.Com III-V (O.U) ",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/6207/encrypt_files/pass_21829.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "21830",
+              "content_id": "6207",
+              "name": "Unit-2",
+              "file_desc": "Computerised  Accounting, B.Com III-V (O.U) ",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/6207/encrypt_files/pass_21830.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "21831",
+              "content_id": "6207",
+              "name": "Unit-3",
+              "file_desc": "Computerised  Accounting, B.Com III-V (O.U) ",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/6207/encrypt_files/pass_21831.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "21832",
+              "content_id": "6207",
+              "name": "Unit-4",
+              "file_desc": "Computerised  Accounting, B.Com III-V (O.U) ",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/6207/encrypt_files/pass_21832.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "21833",
+              "content_id": "6207",
+              "name": "Unit-5",
+              "file_desc": "Computerised  Accounting, B.Com III-V (O.U) ",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/6207/encrypt_files/pass_21833.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "33982",
+              "content_id": "6207",
+              "name": "DEC-18 [KU]",
+              "file_desc": "DEC-18 [KU]",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/6207/encrypt_files/pass_33982.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "33983",
+              "content_id": "6207",
+              "name": "NOV-DEC-18 QP (MGU)",
+              "file_desc": "NOV-DEC-18 QP (MGU)",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/6207/encrypt_files/pass_33983.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "33984",
+              "content_id": "6207",
+              "name": "NOV-DEC-18 QP [OU]",
+              "file_desc": "NOV-DEC-18 QP [OU]",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/6207/encrypt_files/pass_33984.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "33985",
+              "content_id": "6207",
+              "name": "JUNE-JULY-19 QP [OU]",
+              "file_desc": "JUNE-JULY-19 QP [OU]",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/6207/encrypt_files/pass_33985.epub",
+              "file_type": "PDF"
+            }
+          ]
+        },
+        {
+          "id": "6210",
+          "name": "Introduction to Indian Economy (O.U)",
+          "content_code": "B.Com III-V (O.U)",
+          "author_name": "SIA PUBLISHERS",
+          "price": "70",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/6210/apZyIb.jpg",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "21858",
+              "content_id": "6210",
+              "name": "Content",
+              "file_desc": "Introduction to Indian Economy, B.Com III-V (O.U)",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/6210/encrypt_files/pass_21858.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "21859",
+              "content_id": "6210",
+              "name": "Syllabus",
+              "file_desc": "Introduction to Indian Economy, B.Com III-V (O.U)",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/6210/encrypt_files/pass_21859.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "21860",
+              "content_id": "6210",
+              "name": "Preface",
+              "file_desc": "Introduction to Indian Economy, B.Com III-V (O.U)",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/6210/encrypt_files/pass_21860.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "21861",
+              "content_id": "6210",
+              "name": "Model Papers",
+              "file_desc": "Introduction to Indian Economy, B.Com III-V (O.U)",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/6210/encrypt_files/pass_21861.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "21862",
+              "content_id": "6210",
+              "name": "IQs",
+              "file_desc": "Introduction to Indian Economy, B.Com III-V (O.U)",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/6210/encrypt_files/pass_21862.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "21863",
+              "content_id": "6210",
+              "name": "Definitions",
+              "file_desc": "Introduction to Indian Economy, B.Com III-V (O.U)",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/6210/encrypt_files/pass_21863.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "21864",
+              "content_id": "6210",
+              "name": "Unit-1",
+              "file_desc": "Introduction to Indian Economy, B.Com III-V (O.U)",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/6210/encrypt_files/pass_21864.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "21865",
+              "content_id": "6210",
+              "name": "Unit-2",
+              "file_desc": "Introduction to Indian Economy, B.Com III-V (O.U)",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/6210/encrypt_files/pass_21865.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "33976",
+              "content_id": "6210",
+              "name": "NOV-DEC-18 QP [MGU]",
+              "file_desc": "NOV-DEC-18 QP [MGU]",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/6210/encrypt_files/pass_33976.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "33977",
+              "content_id": "6210",
+              "name": "NOV-DEC-18 QP [O.U]",
+              "file_desc": "NOV-DEC-18 QP [O.U]",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/6210/encrypt_files/pass_33977.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "33978",
+              "content_id": "6210",
+              "name": "JUNE-JULY-19 QP [OU]",
+              "file_desc": "JUNE-JULY-19 QP [OU]",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/6210/encrypt_files/pass_33978.epub",
+              "file_type": "PDF"
+            }
+          ]
+        },
+        {
+          "id": "6212",
+          "name": "Banking Theory and Practice (O.U)",
+          "content_code": "B.Com III-V (O.U)",
+          "author_name": "SIA PUBLISHERS",
+          "price": "76",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/6212/FP83Y5.jpg",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "21895",
+              "content_id": "6212",
+              "name": "Content",
+              "file_desc": "Banking Theory and Practice, B.Sc III-V (O.U)",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/6212/encrypt_files/pass_21895.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "21896",
+              "content_id": "6212",
+              "name": "Preface",
+              "file_desc": "Banking Theory and Practice, B.Sc III-V (O.U)",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/6212/encrypt_files/pass_21896.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "21897",
+              "content_id": "6212",
+              "name": "Syllabus",
+              "file_desc": "Banking Theory and Practice, B.Sc III-V (O.U)",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/6212/encrypt_files/pass_21897.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "21898",
+              "content_id": "6212",
+              "name": "Model Paper",
+              "file_desc": "Banking Theory and Practice, B.Sc III-V (O.U)",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/6212/encrypt_files/pass_21898.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "21899",
+              "content_id": "6212",
+              "name": "IQs",
+              "file_desc": "Banking Theory and Practice, B.Sc III-V (O.U)",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/6212/encrypt_files/pass_21899.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "21900",
+              "content_id": "6212",
+              "name": "Definitions",
+              "file_desc": "Banking Theory and Practice, B.Sc III-V (O.U)",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/6212/encrypt_files/pass_21900.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "21901",
+              "content_id": "6212",
+              "name": "Unit-1",
+              "file_desc": "Banking Theory and Practice, B.Sc III-V (O.U)",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/6212/encrypt_files/pass_21901.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "21902",
+              "content_id": "6212",
+              "name": "Unit-2",
+              "file_desc": "Banking Theory and Practice, B.Sc III-V (O.U)",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/6212/encrypt_files/pass_21902.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "21903",
+              "content_id": "6212",
+              "name": "Unit-3",
+              "file_desc": "Banking Theory and Practice, B.Sc III-V (O.U)",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/6212/encrypt_files/pass_21903.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "21904",
+              "content_id": "6212",
+              "name": "Unit-4",
+              "file_desc": "Banking Theory and Practice, B.Sc III-V (O.U)",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/6212/encrypt_files/pass_21904.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "21905",
+              "content_id": "6212",
+              "name": "Unit-5",
+              "file_desc": "Banking Theory and Practice, B.Sc III-V (O.U)",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/6212/encrypt_files/pass_21905.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "33972",
+              "content_id": "6212",
+              "name": "NOV-DEC-18 QP [MGU]",
+              "file_desc": "NOV-DEC-18 QP [MGU]",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/6212/encrypt_files/pass_33972.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "33973",
+              "content_id": "6212",
+              "name": "NOV-DEC-18 QP [OU]",
+              "file_desc": "NOV-DEC-18 QP [OU]",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/6212/encrypt_files/pass_33973.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "33974",
+              "content_id": "6212",
+              "name": "DEC-18 QP [KU]",
+              "file_desc": "DEC-18 QP [KU]",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/6212/encrypt_files/pass_33974.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "33975",
+              "content_id": "6212",
+              "name": "JUNE-JULY-19 QP [OU]",
+              "file_desc": "JUNE-JULY-19 QP [OU]",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/6212/encrypt_files/pass_33975.epub",
+              "file_type": "PDF"
+            }
+          ]
+        },
+        {
+          "id": "6465",
+          "name": "Important Questions for Engineering Drawing",
+          "content_code": "R161112",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6465/cd5iPh.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "24415",
+              "content_id": "6465",
+              "name": "R161112 Engineering Drawing",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6465/encrypt_files/pass_24415.epub",
+              "file_type": "PDF"
+            }
+          ]
+        },
+        {
+          "id": "6506",
+          "name": "testingbook_1",
+          "content_code": "test",
+          "author_name": "haritha",
+          "price": "123",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/161994/training_material/6506/H3uEBL.jpg",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "24848",
+              "content_id": "6506",
+              "name": "test",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/161994/training_material/6506/encrypt_files/Kor6VV.epub",
+              "file_type": "ePUB"
+            }
+          ]
+        },
+        {
+          "id": "6528",
+          "name": "epub_test",
+          "content_code": "test",
+          "author_name": "haritha",
+          "price": "342",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/161994/training_material/6528/7UILLD.jpg",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "24943",
+              "content_id": "6528",
+              "name": "epub",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/161994/training_material/6528/encrypt_files/HsALUN.epub",
+              "file_type": "ePUB"
+            }
+          ]
+        },
+        {
+          "id": "6560",
+          "name": "Advanced Mechanics Of Solid_Syllabus",
+          "content_code": "P1MEBC04",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6560/XWp0hP.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "25015",
+              "content_id": "6560",
+              "name": "P1MEBC04 Advanced Mechanics Of Solid_Syllabus",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6560/encrypt_files/pass_25015.epub",
+              "file_type": "PDF"
+            }
+          ]
+        },
+        {
+          "id": "6562",
+          "name": "Computational Methods and Techniques_Syllabus",
+          "content_code": "P1PGCC01",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6562/tR47F8.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "25017",
+              "content_id": "6562",
+              "name": "P1PGCC01 Computational Methods and Techniques_Syllabus",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6562/encrypt_files/pass_25017.epub",
+              "file_type": "PDF"
+            }
+          ]
+        },
+        {
+          "id": "6564",
+          "name": "Finite Element Analysis and its application to the civil engineering_Syllabus",
+          "content_code": "P1PGCC04",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6564/VbVQ6d.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "25033",
+              "content_id": "6564",
+              "name": "P1PGCC04 Finite Element Analysis and its application to the civil engineering_Syllabus",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6564/encrypt_files/pass_25033.epub",
+              "file_type": "PDF"
+            }
+          ]
+        },
+        {
+          "id": "6566",
+          "name": "Engineering Physics - I - Syllabus",
+          "content_code": "RAS101",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6566/sK0cQy.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "25035",
+              "content_id": "6566",
+              "name": "Engineering Physics",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6566/encrypt_files/pass_25035.epub",
+              "file_type": "PDF"
+            }
+          ]
+        },
+        {
+          "id": "6567",
+          "name": "Engineering Mathematics - I - Syllabus",
+          "content_code": "RAS103",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6567/hX6DtU.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "25071",
+              "content_id": "6567",
+              "name": "RAS103 Engineering Mathematics - I - Syllabus",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6567/encrypt_files/pass_25071.epub",
+              "file_type": "PDF"
+            }
+          ]
+        },
+        {
+          "id": "6568",
+          "name": "Basic Electrical Engineering - Syllabus",
+          "content_code": "REE101",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6568/dISvA0.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "25072",
+              "content_id": "6568",
+              "name": "REE101 Basic Electrical Engineering - Syllabus",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6568/encrypt_files/pass_25072.epub",
+              "file_type": "PDF"
+            }
+          ]
+        },
+        {
+          "id": "6569",
+          "name": "Basic Electrical Engineering - Syllabus",
+          "content_code": "REE201",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6569/Y7exXr.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "25073",
+              "content_id": "6569",
+              "name": "REE201 Basic Electrical Engineering - Syllabus",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6569/encrypt_files/pass_25073.epub",
+              "file_type": "PDF"
+            }
+          ]
+        },
+        {
+          "id": "6580",
+          "name": "Electronic Circuits-I",
+          "content_code": "EC8351",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6580/hbpWTJ.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "25174",
+              "content_id": "6580",
+              "name": "Unit I - EC8351 Electronic Circuits-I",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6580/encrypt_files/denfua.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "25175",
+              "content_id": "6580",
+              "name": "Unit II - EC8351 Electronic Circuits-I",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6580/encrypt_files/l0RcUV.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "25176",
+              "content_id": "6580",
+              "name": "Unit III - EC8351 Electronic Circuits-I",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6580/encrypt_files/T1emxP.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "25177",
+              "content_id": "6580",
+              "name": "Unit IV - EC8351 Electronic Circuits-I",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6580/encrypt_files/1K7Lg6.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "25178",
+              "content_id": "6580",
+              "name": "Unit V - EC8351 Electronic Circuits-I",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6580/encrypt_files/HIsbiG.epub",
+              "file_type": "ePUB"
+            }
+          ]
+        },
+        {
+          "id": "6676",
+          "name": "testbook_haritha",
+          "content_code": "test",
+          "author_name": "haritha",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/161994/training_material/6676/bAUNkj.jpg",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "26344",
+              "content_id": "6676",
+              "name": "testbook_epub",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/161994/training_material/6676/encrypt_files/F43YE0.epub",
+              "file_type": "ePUB"
+            }
+          ]
+        },
+        {
+          "id": "6680",
+          "name": "Software Engineering",
+          "content_code": "CS503PC",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6680/ZWXDXf.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "26359",
+              "content_id": "6680",
+              "name": "Unit I - CS503PC Software Engineering",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6680/encrypt_files/vFY2WG.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "26360",
+              "content_id": "6680",
+              "name": "Unit II - CS503PC Software Engineering",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6680/encrypt_files/XQdUoT.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "26361",
+              "content_id": "6680",
+              "name": "Unit III - CS503PC Software Engineering",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6680/encrypt_files/Azlu0h.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "26362",
+              "content_id": "6680",
+              "name": "Unit IV - CS503PC Software Engineering",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6680/encrypt_files/wCJSNa.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "26363",
+              "content_id": "6680",
+              "name": "Unit V - CS503PC Software Engineering",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6680/encrypt_files/A2ENYI.epub",
+              "file_type": "ePUB"
+            }
+          ]
+        },
+        {
+          "id": "6699",
+          "name": "Programming for Problem Solving",
+          "content_code": "ULZ0465",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6699/TZFDQ9.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "26585",
+              "content_id": "6699",
+              "name": "Unit I - ULZ0465 Programming for Problem Solving",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6699/encrypt_files/1MlZqn.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "26586",
+              "content_id": "6699",
+              "name": "Unit II - ULZ0465 Programming for Problem Solving",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6699/encrypt_files/FsrsWk.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "26587",
+              "content_id": "6699",
+              "name": "Unit III - ULZ0465 Programming for Problem Solving",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6699/encrypt_files/2vT7rE.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "26588",
+              "content_id": "6699",
+              "name": "Unit IV - ULZ0465 Programming for Problem Solving",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6699/encrypt_files/lsbrXq.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "26589",
+              "content_id": "6699",
+              "name": "Unit V - ULZ0465 Programming for Problem Solving",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6699/encrypt_files/ZwhT1P.epub",
+              "file_type": "ePUB"
+            }
+          ]
+        },
+        {
+          "id": "6700",
+          "name": "Master the Fundamentals of Nano science",
+          "content_code": "GE2023",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6700/ZmCp5p.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "26625",
+              "content_id": "6700",
+              "name": "Unit I - GE2023 Master the Fundamentals of Nano science",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6700/encrypt_files/FX8bDa.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "26626",
+              "content_id": "6700",
+              "name": "Unit II - GE2023 Master the Fundamentals of Nano science",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6700/encrypt_files/Wk2Dxn.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "26627",
+              "content_id": "6700",
+              "name": "Unit III - GE2023 Master the Fundamentals of Nano science",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6700/encrypt_files/zdoRh3.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "26628",
+              "content_id": "6700",
+              "name": "Unit IV - GE2023 Master the Fundamentals of Nano science",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6700/encrypt_files/WpKyrj.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "26629",
+              "content_id": "6700",
+              "name": "Unit V - GE2023 Master the Fundamentals of Nano science",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6700/encrypt_files/f9i1zM.epub",
+              "file_type": "ePUB"
+            }
+          ]
+        },
+        {
+          "id": "6702",
+          "name": "Statistics With r Programming",
+          "content_code": "R1621051",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6702/lzySvy.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "26641",
+              "content_id": "6702",
+              "name": "Unit I - R1621051 Statistics With r Programming",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6702/encrypt_files/7NBMix.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "26642",
+              "content_id": "6702",
+              "name": "Unit II - R1621051 Statistics With r Programming",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6702/encrypt_files/CIasiL.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "26643",
+              "content_id": "6702",
+              "name": "Unit III - R1621051 Statistics With r Programming",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6702/encrypt_files/W9Tm2w.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "26644",
+              "content_id": "6702",
+              "name": "Unit IV - R1621051 Statistics With r Programming",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6702/encrypt_files/vKCbbx.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "26645",
+              "content_id": "6702",
+              "name": "Unit V - R1621051 Statistics With r Programming",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6702/encrypt_files/Tg8OIB.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "26646",
+              "content_id": "6702",
+              "name": "Unit VI - R1621051 Statistics With r Programming",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6702/encrypt_files/QI97QM.epub",
+              "file_type": "ePUB"
+            }
+          ]
+        },
+        {
+          "id": "6725",
+          "name": "Data Structures (JNTU-K)",
+          "content_code": "B.Tech III-II (EEE)",
+          "author_name": "SIA PUBLISHERS",
+          "price": "76",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/6725/Vzl9Dz.jpg",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "26992",
+              "content_id": "6725",
+              "name": "Content",
+              "file_desc": "Data Structures, B.Tech III-Year II-Sem (EEE) JNTU - Kakinada, Low Price 2019 Edition",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/6725/encrypt_files/pass_26992.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "26993",
+              "content_id": "6725",
+              "name": "Preface",
+              "file_desc": "Data Structures, B.Tech III-Year II-Sem (EEE) JNTU - Kakinada, Low Price 2019 Edition",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/6725/encrypt_files/pass_26993.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "26994",
+              "content_id": "6725",
+              "name": "Syllabus",
+              "file_desc": "Data Structures, B.Tech III-Year II-Sem (EEE) JNTU - Kakinada, Low Price 2019 Edition",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/6725/encrypt_files/pass_26994.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "26995",
+              "content_id": "6725",
+              "name": "MID-I",
+              "file_desc": "Data Structures, B.Tech III-Year II-Sem (EEE) JNTU - Kakinada, Low Price 2019 Edition",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/6725/encrypt_files/pass_26995.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "26996",
+              "content_id": "6725",
+              "name": "MID-II",
+              "file_desc": "Data Structures, B.Tech III-Year II-Sem (EEE) JNTU - Kakinada, Low Price 2019 Edition",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/6725/encrypt_files/pass_26996.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "26997",
+              "content_id": "6725",
+              "name": "IQ",
+              "file_desc": "Data Structures, B.Tech III-Year II-Sem (EEE) JNTU - Kakinada, Low Price 2019 Edition",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/6725/encrypt_files/pass_26997.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "26998",
+              "content_id": "6725",
+              "name": "MP",
+              "file_desc": "Data Structures, B.Tech III-Year II-Sem (EEE) JNTU - Kakinada, Low Price 2019 Edition",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/6725/encrypt_files/pass_26998.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "26999",
+              "content_id": "6725",
+              "name": "Unit-1",
+              "file_desc": "Data Structures, B.Tech III-Year II-Sem (EEE) JNTU - Kakinada, Low Price 2019 Edition",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/6725/encrypt_files/pass_26999.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "27000",
+              "content_id": "6725",
+              "name": "Unit-2",
+              "file_desc": "Data Structures, B.Tech III-Year II-Sem (EEE) JNTU - Kakinada, Low Price 2019 Edition",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/6725/encrypt_files/pass_27000.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "27001",
+              "content_id": "6725",
+              "name": "Unit-3",
+              "file_desc": "Data Structures, B.Tech III-Year II-Sem (EEE) JNTU - Kakinada, Low Price 2019 Edition",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/6725/encrypt_files/pass_27001.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "27002",
+              "content_id": "6725",
+              "name": "Unit-4",
+              "file_desc": "Data Structures, B.Tech III-Year II-Sem (EEE) JNTU - Kakinada, Low Price 2019 Edition",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/6725/encrypt_files/pass_27002.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "27003",
+              "content_id": "6725",
+              "name": "Unit-5",
+              "file_desc": "Data Structures, B.Tech III-Year II-Sem (EEE) JNTU - Kakinada, Low Price 2019 Edition",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/6725/encrypt_files/pass_27003.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "27004",
+              "content_id": "6725",
+              "name": "Unit-6",
+              "file_desc": "Data Structures, B.Tech III-Year II-Sem (EEE) JNTU - Kakinada, Low Price 2019 Edition",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/6725/encrypt_files/pass_27004.epub",
+              "file_type": "PDF"
+            }
+          ]
+        },
+        {
+          "id": "6744",
+          "name": "Circuit analysis",
+          "content_code": "ULZ0468",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6744/q6Jg4G.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "27182",
+              "content_id": "6744",
+              "name": "Unit I - ULZ0468 Circuit analysis",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6744/encrypt_files/J1iiEh.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "27183",
+              "content_id": "6744",
+              "name": "Unit II - ULZ0468 Circuit analysis",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6744/encrypt_files/Gxjfhu.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "27184",
+              "content_id": "6744",
+              "name": "Unit III - ULZ0468 Circuit analysis",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6744/encrypt_files/EoeLbo.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "27185",
+              "content_id": "6744",
+              "name": "Unit IV - ULZ0468 Circuit analysis",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6744/encrypt_files/VI5yR6.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "27186",
+              "content_id": "6744",
+              "name": "Unit V - ULZ0468 Circuit analysis",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6744/encrypt_files/WNtbDj.epub",
+              "file_type": "ePUB"
+            }
+          ]
+        },
+        {
+          "id": "6751",
+          "name": "Basic Electronics and Devices",
+          "content_code": "RT21023",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6751/OLP57c.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "27265",
+              "content_id": "6751",
+              "name": "Unit I  - RT21023 Basic Electronics and Devices",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6751/encrypt_files/yqT3pC.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "27266",
+              "content_id": "6751",
+              "name": "Unit II  - RT21023 Basic Electronics and Devices",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6751/encrypt_files/PczlNj.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "27267",
+              "content_id": "6751",
+              "name": "Unit III  - RT21023 Basic Electronics and Devices",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6751/encrypt_files/sPXPmZ.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "27268",
+              "content_id": "6751",
+              "name": "Unit IV  - RT21023 Basic Electronics and Devices",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6751/encrypt_files/DjnipB.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "27269",
+              "content_id": "6751",
+              "name": "Unit V  - RT21023 Basic Electronics and Devices",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6751/encrypt_files/Cq5Wbv.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "27270",
+              "content_id": "6751",
+              "name": "Unit VI  - RT21023 Basic Electronics and Devices",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6751/encrypt_files/dXWJWI.epub",
+              "file_type": "ePUB"
+            }
+          ]
+        },
+        {
+          "id": "6752",
+          "name": "Basic Electronics and Devices",
+          "content_code": "ULZ0471",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6752/hbgqyO.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "27272",
+              "content_id": "6752",
+              "name": "Unit I - ULZ0471 Basic Electronics and Devices",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6752/encrypt_files/W8NlxA.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "27273",
+              "content_id": "6752",
+              "name": "Unit II - ULZ0471 Basic Electronics and Devices",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6752/encrypt_files/nnz9Z7.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "27274",
+              "content_id": "6752",
+              "name": "Unit III - ULZ0471 Basic Electronics and Devices",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6752/encrypt_files/OHgbyu.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "27275",
+              "content_id": "6752",
+              "name": "Unit IV - ULZ0471 Basic Electronics and Devices",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6752/encrypt_files/IRgICu.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "27276",
+              "content_id": "6752",
+              "name": "Unit V - ULZ0471 Basic Electronics and Devices",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6752/encrypt_files/8kYi0D.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "27277",
+              "content_id": "6752",
+              "name": "Unit VI - ULZ0471 Basic Electronics and Devices",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/6752/encrypt_files/cY5g8u.epub",
+              "file_type": "ePUB"
+            }
+          ]
+        },
+        {
+          "id": "11002",
+          "name": "Microsoft Dynamics AX 2012 Services",
+          "content_code": "PKT4184",
+          "author_name": "Klaas Deforche",
+          "price": "299",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/194332/training_material/11002/9WMWLH.jpg",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "31830",
+              "content_id": "11002",
+              "name": "Microsoft Dynamics AX 2012 Services",
+              "file_desc": "Microsoft Dynamics AX 2012 Services\r\n",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/194332/training_material/11002/encrypt_files/pass_31830.epub",
+              "file_type": "PDF"
+            }
+          ]
+        },
+        {
+          "id": "11844",
+          "name": "Applied Chemistry",
+          "content_code": "1.4",
+          "author_name": "Ulektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/11844/ksl8O2.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "33549",
+              "content_id": "11844",
+              "name": "Unit II - 1.4 Applied Chemistry",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/11844/encrypt_files/wS9nEX.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "33550",
+              "content_id": "11844",
+              "name": "Unit III - 1.4 Applied Chemistry",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/11844/encrypt_files/Da6aNa.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "33551",
+              "content_id": "11844",
+              "name": "Unit IV - 1.4 Applied Chemistry",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/11844/encrypt_files/46j2Gu.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "33552",
+              "content_id": "11844",
+              "name": "Unit V - 1.4 Applied Chemistry",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/11844/encrypt_files/wDKUQq.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "33553",
+              "content_id": "11844",
+              "name": "Unit VI - 1.4 Applied Chemistry",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/11844/encrypt_files/hjC0MW.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "33554",
+              "content_id": "11844",
+              "name": "Unit VII - 1.4 Applied Chemistry",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/11844/encrypt_files/3a6u6w.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "33555",
+              "content_id": "11844",
+              "name": "Unit VIII - 1.4 Applied Chemistry",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/11844/encrypt_files/WcNSK8.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "33556",
+              "content_id": "11844",
+              "name": "Unit IX - 1.4 Applied Chemistry",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/11844/encrypt_files/jlFW4T.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "33557",
+              "content_id": "11844",
+              "name": "Unit X - 1.4 Applied Chemistry",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/11844/encrypt_files/1ByIZB.epub",
+              "file_type": "ePUB"
+            }
+          ]
+        },
+        {
+          "id": "12016",
+          "name": "Chemical Technology_Syllabus",
+          "content_code": "RCH503",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/12016/vYIAuq.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "34375",
+              "content_id": "12016",
+              "name": "RCH503 Chemical Technology_Syllabus",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/12016/encrypt_files/pass_34375.epub",
+              "file_type": "PDF"
+            }
+          ]
+        },
+        {
+          "id": "12017",
+          "name": "Computational Fluid Dynamics_Syllabus",
+          "content_code": "RCH051",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/12017/XQO0hV.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "34376",
+              "content_id": "12017",
+              "name": "RCH051 Computational Fluid Dynamics_Syllabus",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/12017/encrypt_files/pass_34376.epub",
+              "file_type": "PDF"
+            }
+          ]
+        },
+        {
+          "id": "12018",
+          "name": "Optimization Techniques_Syllabus",
+          "content_code": "RCH052",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/12018/fYdyll.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "34377",
+              "content_id": "12018",
+              "name": "RCH052 Optimization Techniques_Syllabus",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/12018/encrypt_files/pass_34377.epub",
+              "file_type": "PDF"
+            }
+          ]
+        },
+        {
+          "id": "12019",
+          "name": "Numerical Methods for Chemical Engineer_Syllabus",
+          "content_code": "RCH053",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/12019/wU4eTx.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "34378",
+              "content_id": "12019",
+              "name": "RCH053 Numerical Methods for Chemical Engineer_Syllabus",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/12019/encrypt_files/pass_34378.epub",
+              "file_type": "PDF"
+            }
+          ]
+        },
+        {
+          "id": "12020",
+          "name": "Statistical Design of Experiments_Syllabus",
+          "content_code": "RCH054",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/12020/wuG8JH.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "34379",
+              "content_id": "12020",
+              "name": "RCH054 Statistical Design of Experiments_Syllabus",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/12020/encrypt_files/pass_34379.epub",
+              "file_type": "PDF"
+            }
+          ]
+        },
+        {
+          "id": "12080",
+          "name": "Securities Laws and Financial Markets",
+          "content_code": "ULZ0524",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/12080/BrSigV.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "34559",
+              "content_id": "12080",
+              "name": "ULZ0524 Securities Laws and Financial Markets",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/12080/encrypt_files/pass_34559.epub",
+              "file_type": "PDF"
+            }
+          ]
+        },
+        {
+          "id": "12092",
+          "name": "Labour Legislations-II",
+          "content_code": "ULZ0536",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/12092/sTjLFI.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "34571",
+              "content_id": "12092",
+              "name": "ULZ0536 Labour Legislations-II",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/12092/encrypt_files/pass_34571.epub",
+              "file_type": "PDF"
+            }
+          ]
+        },
+        {
+          "id": "12101",
+          "name": "Computers and Banking",
+          "content_code": "ULZ0545",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/12101/jtHJ9C.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "34580",
+              "content_id": "12101",
+              "name": "ULZ0545 Computers and Banking",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/12101/encrypt_files/pass_34580.epub",
+              "file_type": "PDF"
+            }
+          ]
+        },
+        {
+          "id": "12103",
+          "name": "Project Finance",
+          "content_code": "ULZ0547",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/12103/xQNvGK.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "34582",
+              "content_id": "12103",
+              "name": "ULZ0547 Project Finance",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/12103/encrypt_files/pass_34582.epub",
+              "file_type": "PDF"
+            }
+          ]
+        },
+        {
+          "id": "12104",
+          "name": "Mutual Fund Management",
+          "content_code": "ULZ0548",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/12104/TMfkFD.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "34583",
+              "content_id": "12104",
+              "name": "ULZ0548 Mutual Fund Management",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/12104/encrypt_files/pass_34583.epub",
+              "file_type": "PDF"
+            }
+          ]
+        },
+        {
+          "id": "12105",
+          "name": "Merchant Banking",
+          "content_code": "ULZ0549",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/12105/hXg2ZG.png",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "34584",
+              "content_id": "12105",
+              "name": "ULZ0549 Merchant Banking",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/12105/encrypt_files/pass_34584.epub",
+              "file_type": "PDF"
+            }
+          ]
+        },
+        {
+          "id": "12189",
+          "name": "CHEMISTRY I-YEAR [LAST MINUTE REVISION]",
+          "content_code": "Bi.PC, MPC",
+          "author_name": "SIA PUBLISHERS",
+          "price": "49",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/12189/t3V39z.jpg",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "34792",
+              "content_id": "12189",
+              "name": "CHEMISTRY I-YEAR",
+              "file_desc": "CHEMISTRY I-YEAR, Bi.PC, MPC",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/12189/encrypt_files/pass_34792.epub",
+              "file_type": "PDF"
+            }
+          ]
+        },
+        {
+          "id": "12191",
+          "name": "COMMERCE II-YEAR [LAST MINUTE REVISION]",
+          "content_code": "CEC, MEC",
+          "author_name": "SIA PUBLISHERS",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/12191/wDrzRl.jpg",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "34801",
+              "content_id": "12191",
+              "name": "COMMERCE II-YEAR [LAST MINUTE REVISION]",
+              "file_desc": "COMMERCE II-YEAR [LAST MINUTE REVISION], CEC, MEC",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/12191/encrypt_files/pass_34801.epub",
+              "file_type": "PDF"
+            }
+          ]
+        },
+        {
+          "id": "12196",
+          "name": "ECONOMICS I-YEAR [LAST MINUTE REVISION]",
+          "content_code": "CEC, MEC",
+          "author_name": "SIA PUBLISHERS",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/12196/O8h5Ay.jpg",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "34816",
+              "content_id": "12196",
+              "name": "ECONOMICS I-YEAR",
+              "file_desc": "ECONOMICS I-YEAR",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/12196/encrypt_files/pass_34816.epub",
+              "file_type": "PDF"
+            }
+          ]
+        },
+        {
+          "id": "12199",
+          "name": "PHYSICS I-YEAR [LAST MINUTE REVISION]",
+          "content_code": "Bi.PC, MPC",
+          "author_name": "SIA PUBLISHERS",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/12199/CefAot.jpg",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "34809",
+              "content_id": "12199",
+              "name": "PHYSICS I-YEAR ",
+              "file_desc": "PHYSICS I-YEAR [LAST MINUTE REVISION]",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/12199/encrypt_files/pass_34809.epub",
+              "file_type": "PDF"
+            }
+          ]
+        },
+        {
+          "id": "12200",
+          "name": "PHYSICS II-YEAR [LAST MINUTE REVISION]",
+          "content_code": "Bi.PC, MPC",
+          "author_name": "SIA PUBLISHERS",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/12200/ekyG6l.jpg",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "34810",
+              "content_id": "12200",
+              "name": "PHYSICS II-YEAR ",
+              "file_desc": "PHYSICS II-YEAR [LAST MINUTE REVISION]",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/12200/encrypt_files/pass_34810.epub",
+              "file_type": "PDF"
+            }
+          ]
+        },
+        {
+          "id": "12221",
+          "name": "EM Waves and Transmission Lines (JNTU-K)",
+          "content_code": "B.Tech II-II (ECE)",
+          "author_name": "SIA PUBLISHERS",
+          "price": "88",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/12221/a63wYc.jpg",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "34921",
+              "content_id": "12221",
+              "name": "CONTENT",
+              "file_desc": "CONTENT",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/12221/encrypt_files/pass_34921.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "34922",
+              "content_id": "12221",
+              "name": "PREFACE",
+              "file_desc": "PREFACE",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/12221/encrypt_files/pass_34922.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "34923",
+              "content_id": "12221",
+              "name": "SYLLABUS",
+              "file_desc": "SYLLABUS",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/12221/encrypt_files/pass_34923.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "34924",
+              "content_id": "12221",
+              "name": "Formulae",
+              "file_desc": "Formulae",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/12221/encrypt_files/pass_34924.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "34925",
+              "content_id": "12221",
+              "name": "FAQ",
+              "file_desc": "FAQ",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/12221/encrypt_files/pass_34925.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "34926",
+              "content_id": "12221",
+              "name": "MID-1",
+              "file_desc": "MID-1",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/12221/encrypt_files/pass_34926.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "34927",
+              "content_id": "12221",
+              "name": "MID-2",
+              "file_desc": "MID-2",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/12221/encrypt_files/pass_34927.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "34928",
+              "content_id": "12221",
+              "name": "MPs",
+              "file_desc": "MPs",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/12221/encrypt_files/pass_34928.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "34929",
+              "content_id": "12221",
+              "name": "SET-1",
+              "file_desc": "SET-1",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/12221/encrypt_files/pass_34929.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "34930",
+              "content_id": "12221",
+              "name": "SET-2",
+              "file_desc": "SET-2",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/12221/encrypt_files/pass_34930.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "34931",
+              "content_id": "12221",
+              "name": "SET-3",
+              "file_desc": "SET-3",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/12221/encrypt_files/pass_34931.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "34932",
+              "content_id": "12221",
+              "name": "SET-4",
+              "file_desc": "SET-4",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/12221/encrypt_files/pass_34932.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "34933",
+              "content_id": "12221",
+              "name": "UNIT-1",
+              "file_desc": "UNIT-1",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/12221/encrypt_files/pass_34933.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "34934",
+              "content_id": "12221",
+              "name": "UNIT-2",
+              "file_desc": "UNIT-2",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/12221/encrypt_files/pass_34934.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "34935",
+              "content_id": "12221",
+              "name": "UNIT-3",
+              "file_desc": "UNIT-3",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/12221/encrypt_files/pass_34935.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "34936",
+              "content_id": "12221",
+              "name": "UNIT-4",
+              "file_desc": "UNIT-4",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/12221/encrypt_files/pass_34936.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "34937",
+              "content_id": "12221",
+              "name": "UNIT-5",
+              "file_desc": "UNIT-5",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/12221/encrypt_files/pass_34937.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "34938",
+              "content_id": "12221",
+              "name": "UNIT-6",
+              "file_desc": "UNIT-6",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/12221/encrypt_files/pass_34938.epub",
+              "file_type": "PDF"
+            }
+          ]
+        },
+        {
+          "id": "12222",
+          "name": "Pulse and Digital Circuits (JNTU-K)",
+          "content_code": "B.Tech II-II (ECE)",
+          "author_name": "SIA PUBLISHERS",
+          "price": "88",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/12222/8A9MUS.jpg",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "34939",
+              "content_id": "12222",
+              "name": "CONTENT",
+              "file_desc": "CONTENT",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/12222/encrypt_files/pass_34939.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "34940",
+              "content_id": "12222",
+              "name": "PREFACE",
+              "file_desc": "PREFACE",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/12222/encrypt_files/pass_34940.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "34941",
+              "content_id": "12222",
+              "name": "SYLLABUS",
+              "file_desc": "SYLLABUS",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/12222/encrypt_files/pass_34941.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "34942",
+              "content_id": "12222",
+              "name": "Formulae",
+              "file_desc": "Formulae",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/12222/encrypt_files/pass_34942.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "34943",
+              "content_id": "12222",
+              "name": "FAQs",
+              "file_desc": "FAQs",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/12222/encrypt_files/pass_34943.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "34944",
+              "content_id": "12222",
+              "name": "MID-I",
+              "file_desc": "MID-I",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/12222/encrypt_files/pass_34944.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "34945",
+              "content_id": "12222",
+              "name": "MID-II",
+              "file_desc": "MID-II",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/12222/encrypt_files/pass_34945.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "34946",
+              "content_id": "12222",
+              "name": "MPs",
+              "file_desc": "MPs",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/12222/encrypt_files/pass_34946.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "34947",
+              "content_id": "12222",
+              "name": "SET-1",
+              "file_desc": "SET-1",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/12222/encrypt_files/pass_34947.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "34948",
+              "content_id": "12222",
+              "name": "SET-2",
+              "file_desc": "SET-2",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/12222/encrypt_files/pass_34948.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "34949",
+              "content_id": "12222",
+              "name": "SET-3",
+              "file_desc": "SET-3",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/12222/encrypt_files/pass_34949.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "34950",
+              "content_id": "12222",
+              "name": "SET-4",
+              "file_desc": "SET-4",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/12222/encrypt_files/pass_34950.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "34951",
+              "content_id": "12222",
+              "name": "UNIT-1",
+              "file_desc": "UNIT-1",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/12222/encrypt_files/pass_34951.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "34952",
+              "content_id": "12222",
+              "name": "UNIT-2",
+              "file_desc": "UNIT-2",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/12222/encrypt_files/pass_34952.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "34953",
+              "content_id": "12222",
+              "name": "UNIT-3",
+              "file_desc": "UNIT-3",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/12222/encrypt_files/pass_34953.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "34954",
+              "content_id": "12222",
+              "name": "UNIT-4",
+              "file_desc": "UNIT-4",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/12222/encrypt_files/pass_34954.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "34955",
+              "content_id": "12222",
+              "name": "UNIT-5",
+              "file_desc": "UNIT-5",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/12222/encrypt_files/pass_34955.epub",
+              "file_type": "PDF"
+            },
+            {
+              "id": "34956",
+              "content_id": "12222",
+              "name": "UNIT-6",
+              "file_desc": "UNIT-6",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/64899/training_material/12222/encrypt_files/pass_34956.epub",
+              "file_type": "PDF"
+            }
+          ]
+        },
+        {
+          "id": "12448",
+          "name": "Environmental Studies",
+          "content_code": "ULZPT0190",
+          "author_name": "uLektz",
+          "price": "0",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/12448/okpRLI.jpg",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "36674",
+              "content_id": "12448",
+              "name": "Environmental Studies",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/12448/encrypt_files/pass_36674.epub",
+              "file_type": "PDF"
+            }
+          ]
+        },
+        {
+          "id": "12495",
+          "name": "Income Tax Law and Practice AY 2020-21, 8e",
+          "content_code": "UG Commerce",
+          "author_name": "A Murthy",
+          "price": "342",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/48765/training_material/12495/H65SBM.jpg",
+          "expiry_status": false,
+          "book_diff": "Personal",
+          "collection": [
+            {
+              "id": "37242",
+              "content_id": "12495",
+              "name": "Income Tax AY 2020-21 A Murthy",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/48765/training_material/12495/encrypt_files/pass_37242.epub",
+              "file_type": "PDF"
+            }
+          ]
+        }
+      ],
+      "elibraryBook": [
+        {
+          "id": "38",
+          "name": "Surveying I",
+          "content_code": "CE6304",
+          "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/38/x0nOMR.png",
+          "institutionName": "Ranganathan Engineering College",
+          "expiry_status": false,
+          "book_diff": "Publisher",
+          "collection": [
+            {
+              "id": "6544",
+              "content_id": "38",
+              "name": "Unit III - CE6304 Surveying -I",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/38/encrypt_files/G8tAXM.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "6545",
+              "content_id": "38",
+              "name": "Unit IV - CE6304 Surveying -I",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/38/encrypt_files/BY0lbK.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "6546",
+              "content_id": "38",
+              "name": "Unit V - CE6304 Surveying -I",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/38/encrypt_files/7M70lD.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "7233",
+              "content_id": "38",
+              "name": "Unit I - CE6304 Surveying -I",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/38/encrypt_files/zaJgTy.epub",
+              "file_type": "ePUB"
+            },
+            {
+              "id": "7235",
+              "content_id": "38",
+              "name": "Unit II - CE6304 Surveying -I",
+              "file_desc": "",
+              "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/38/encrypt_files/nSCgGE.epub",
+              "file_type": "ePUB"
+            }
+          ]
+        }
+      ]
+    },
+    "Institution": {
+      "BookInfo": [
+        {
+          "subjectId": "4533",
+          "subjectCode": "GE81512",
+          "subjectName": "Problem Solving and Python Programming",
+          "Content": []
+        },
+        {
+          "subjectId": "4534",
+          "subjectCode": "GE8152",
+          "subjectName": "Engineering Graphics",
+          "Content": [
+            {
+              "id": "1527",
+              "content_code": "GE8152",
+              "name": "Engineering Graphics - Syllabus",
+              "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/1527/n0Ttn8.png",
+              "expiry_status": false,
+              "institutionName": "Ranganathan Engineering College",
+              "book_diff": "Publisher",
+              "collection": [
+                {
+                  "id": "10922",
+                  "content_id": "1527",
+                  "name": "GE8152 Engineering Graphics",
+                  "file_desc": "",
+                  "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/1527/encrypt_files/pass_10922.epub",
+                  "file_type": "PDF"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subjectId": "4535",
+          "subjectCode": "HS8151 ",
+          "subjectName": "Communicative English",
+          "Content": [
+            {
+              "id": "1528",
+              "content_code": "HS8151 ",
+              "name": "Communicative English - Syllabus",
+              "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/1528/2efnnp.png",
+              "expiry_status": false,
+              "institutionName": "Ranganathan Engineering College",
+              "book_diff": "Publisher",
+              "collection": [
+                {
+                  "id": "10923",
+                  "content_id": "1528",
+                  "name": "HS8151 Communicative English",
+                  "file_desc": "",
+                  "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/1528/encrypt_files/pass_10923.epub",
+                  "file_type": "PDF"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subjectId": "4634",
+          "subjectCode": "MA8151",
+          "subjectName": "Engineering Mathematics-I",
+          "Content": [
+            {
+              "id": "1529",
+              "content_code": "MA8151",
+              "name": "Engineering Mathematics - I - Syllabus",
+              "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/1529/c8vkzS.png",
+              "expiry_status": false,
+              "institutionName": "Ranganathan Engineering College",
+              "book_diff": "Publisher",
+              "collection": [
+                {
+                  "id": "10924",
+                  "content_id": "1529",
+                  "name": "MA8151 Engineering Mathematics - I",
+                  "file_desc": "",
+                  "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/1529/encrypt_files/pass_10924.epub",
+                  "file_type": "PDF"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "subjectId": "4531",
+          "subjectCode": "PH8151",
+          "subjectName": "Engineering Physics",
+          "Content": [
+            {
+              "id": "1530",
+              "content_code": "PH8151",
+              "name": "Engineering Physics - Syllabus",
+              "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/1530/Yxa4ya.png",
+              "expiry_status": false,
+              "institutionName": "Ranganathan Engineering College",
+              "book_diff": "Publisher",
+              "collection": [
+                {
+                  "id": "10925",
+                  "content_id": "1530",
+                  "name": "PH8151 Engineering Physics",
+                  "file_desc": "",
+                  "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/1530/encrypt_files/pass_10925.epub",
+                  "file_type": "PDF"
+                }
+              ]
+            },
+            {
+              "id": "25198",
+              "content_code": "PH8151",
+              "name": "test",
+              "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/img/faculty/2.jpg",
+              "expiry_status": false,
+              "institutionName": "Ranganathan Engineering College",
+              "book_diff": "Teacher",
+              "collection": [
+                {
+                  "id": "25198",
+                  "content_id": "25198",
+                  "name": "test",
+                  "file_desc": "",
+                  "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/0/encrypt_files/pass_3474.pdf",
+                  "file_type": "PDF"
+                }
+              ]
+            },
+            {
+              "id": "33037",
+              "content_code": "PH8151",
+              "name": "testbook by nittr",
+              "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/img/faculty/1.jpg",
+              "expiry_status": false,
+              "institutionName": "Ranganathan Engineering College",
+              "book_diff": "Teacher",
+              "collection": [
+                {
+                  "id": "33037",
+                  "content_id": "33037",
+                  "name": "testbook by nittr",
+                  "file_desc": "",
+                  "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/0/encrypt_files/4010.epub",
+                  "file_type": "ePUB"
+                }
+              ]
+            },
+            {
+              "id": "33038",
+              "content_code": "PH8151",
+              "name": "testbook2 by nitttr",
+              "image_path": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/img/faculty/1.jpg",
+              "expiry_status": false,
+              "institutionName": "Ranganathan Engineering College",
+              "book_diff": "Teacher",
+              "collection": [
+                {
+                  "id": "33038",
+                  "content_id": "33038",
+                  "name": "testbook2 by nitttr",
+                  "file_desc": "",
+                  "bookpath": "https://s3.ap-south-1.amazonaws.com/ulektzmumbai/Content/Publisher/7958/training_material/0/encrypt_files/8698.epub",
+                  "file_type": "ePUB"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

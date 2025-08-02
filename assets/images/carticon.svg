@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24" height="24" viewBox="0 0 24 24">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Bookmarl_-_liniar_Background_Mask_" data-name="Bookmarl - liniar (Background/Mask)" width="24" height="24" transform="translate(24 24) rotate(180)" fill="none"/>
+    </clipPath>
+  </defs>
+  <g id="cart" transform="translate(24 24) rotate(180)">
+    <g id="Group_49" data-name="Group 49">
+      <g id="Mask_Group_61" data-name="Mask Group 61" transform="translate(24 24) rotate(180)" clip-path="url(#clip-path)">
+        <path id="cart-2" data-name="cart" d="M23.948,7.122l-2.791,8.791a1.479,1.479,0,0,1-1.409,1.043H8.974a1.538,1.538,0,0,1-1.435-.965L3.417,4.957H1.043a1.043,1.043,0,1,1,0-2.087h3.1a1.068,1.068,0,0,1,.991.7l4.252,11.3H19.3l2.217-7.043H9.235a1.043,1.043,0,1,1,0-2.087H22.957a1.037,1.037,0,0,1,.835.443,1.012,1.012,0,0,1,.157.939ZM9.5,18.339a1.692,1.692,0,1,0,1.2.5A1.72,1.72,0,0,0,9.5,18.339Zm9.365,0a1.692,1.692,0,1,0,1.2.5A1.72,1.72,0,0,0,18.861,18.339Z" transform="translate(0 -0.3)"/>
+      </g>
+    </g>
+  </g>
+</svg>

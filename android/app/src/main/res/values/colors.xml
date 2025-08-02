@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="splash_color">#ffffff</color>
+    <color name="CornflowerBlue">#6495ED</color>
+    <color name="app_colour">#007ee2</color>
+    <color name="white">#FFFFFF</color>
+    <color name="Gray">#808080</color>
+    <color name="black">#000000</color>
+    <color name="gray">#808080</color>
+
+    <drawable name="noteyellow">#f2e265</drawable>
+    <drawable name="notegreen">#cdde72</drawable>
+    <drawable name="noteblue">#9ed0e5</drawable>
+    <drawable name="noterose">#f895ba</drawable>
+    <drawable name="noteviolet">#b698d8</drawable>
+
+</resources>
